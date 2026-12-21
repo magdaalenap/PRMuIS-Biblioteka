@@ -41,7 +41,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Clan.cs" />
+    <Compile Include="Iznajmljivanje.cs" />
+    <Compile Include="Knjiga.cs" />
+    <Compile Include="Poruka.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="TipPoruke.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
