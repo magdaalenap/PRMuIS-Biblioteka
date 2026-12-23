@@ -11,6 +11,7 @@ namespace Zajednicko
         Prijava,
         Iznajmi,
         Vrati,
-        Odgovor
+        Odgovor,
+        MojeKnjige
     }
 }
