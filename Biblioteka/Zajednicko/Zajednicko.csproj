@@ -45,6 +45,7 @@
     <Compile Include="Iznajmljivanje.cs" />
     <Compile Include="Knjiga.cs" />
     <Compile Include="Poruka.cs" />
+    <Compile Include="Prenos.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="TipPoruke.cs" />
   </ItemGroup>
