@@ -6,7 +6,10 @@ using System.Threading.Tasks;
 
 namespace Zajednicko
 {
+    [Serializable]
     public class Clan
     {
+        public int Id { get; set; }
+        public string KorisnickoIme { get; set; }
     }
 }

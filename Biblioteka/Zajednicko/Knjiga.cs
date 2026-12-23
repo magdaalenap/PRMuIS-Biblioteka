@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace Zajednicko
 {
+    [Serializable]
     public class Knjiga
     {
+        public int Id { get; set; }
+        public string Naslov { get; set; }
+        public string Autor { get; set; }
+        public int BrojPrimjeraka { get; set; }
     }
 }
