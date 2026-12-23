@@ -6,7 +6,11 @@ using System.Threading.Tasks;
 
 namespace Zajednicko
 {
-    public class TipPoruke
+    public enum TipPoruke
     {
+        Prijava,
+        Iznajmi,
+        Vrati,
+        Odgovor
     }
 }
